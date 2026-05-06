@@ -6,7 +6,7 @@ WORKDIR /build
 
 RUN wine pip install pyinstaller --quiet
 
-COPY ${SCRIPT_NAME} .
+COPY src/${SCRIPT_NAME} .
 
 RUN rm -rf dist build *.spec
 

@@ -1,4 +1,4 @@
-# GFast ⚡
+# GFast
 
 **Copiador Server-Side de Google Drive com Interface Gráfica**
 

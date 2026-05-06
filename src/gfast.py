@@ -17,10 +17,6 @@ def _is_windows() -> bool:
     return sys.platform == "win32"
 
 def _app_dir() -> str:
-    """Retorna o diretório onde o .exe (PyInstaller) ou o .py está localizado.
-    Garante que progresso.json e config.json sejam sempre salvos ao lado do app,
-    independente do diretório de trabalho atual (os.getcwd()).
-    """
     if getattr(sys, "frozen", False):
         return os.path.dirname(sys.executable)
     return os.path.dirname(os.path.abspath(__file__))
